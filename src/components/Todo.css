@@ -1,0 +1,190 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Gradient colorful background */
+    background: linear-gradient(135deg, #89f7fe, #66a6ff, #fbc2eb, #a6c1ee);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Animate the gradient */
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Main container */
+.todo-container {
+    width: 100%;
+    max-width: 600px;
+    height: 90vh;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease;
+}
+
+/* Header */
+.todo-container header h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Form styling */
+.form form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.todo-input {
+    flex: 1;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.todo-input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0,123,255,0.3);
+}
+
+.todo-btn {
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    background-color: #007bff;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.todo-btn:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+/* Task list styling */
+.myUnOrdList {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.myUnOrdList ul {
+    list-style: none;
+}
+
+/* Smooth item effect */
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    background: linear-gradient(120deg, #fdfbfb, #ebedee);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.todo-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.todo-item span {
+    flex: 1;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Buttons inside task item */
+.check-btn, .delete-btn {
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    margin-left: 5px;
+    transition: 0.3s;
+}
+
+.check-btn {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.check-btn:hover {
+    background-color: #218838;
+    transform: scale(1.1);
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+    transform: scale(1.1);
+}
+
+/* Scrollbar styling */
+.myUnOrdList::-webkit-scrollbar {
+    width: 6px;
+}
+
+.myUnOrdList::-webkit-scrollbar-thumb {
+    background-color: rgba(0,0,0,0.2);
+    border-radius: 3px;
+}
+.date-time {
+  color: black;  /* or any visible color */
+  font-size: 16px;
+  text-align: center;
+  padding-bottom: 20px;
+}
+.clear{
+    background-color: red;
+    font-size: 16px;
+    border-radius: 50px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-left: 100px;
+    
+}
+.checkList {
+  text-decoration: line-through;
+  color: gray;
+  opacity: 0.7;
+  transition: all 0.3s ease;
+}
+
+/* When task is NOT checked (false) */
+.notCheckList {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
